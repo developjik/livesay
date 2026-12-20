@@ -64,7 +64,7 @@
     "test:coverage": "vitest run --coverage"
   },
   "dependencies": {
-    "playwright": "1.65.2"
+    "playwright": "1.66.0"
   },
   "peerDependencies": {
     "@playwright/test": ">=1.45.0",
@@ -79,7 +79,7 @@
     }
   },
   "devDependencies": {
-    "@playwright/test": "1.65.2",
+    "@playwright/test": "1.66.0",
     "@types/node": "^26.6.6",
     "@types/react": "^19.3.0",
     "@vitest/coverage-v8": "^5.1.1",
